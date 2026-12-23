@@ -3,7 +3,12 @@ __pycache__
 *.log
 *.out
 *.pdf
+!assets/slides/*.pdf
 *.db
 *.shelf.*
 venv
 auto
+.DS_Store
+/build/cv.bpx
+/build/cv.bbl
+/.DS_Store

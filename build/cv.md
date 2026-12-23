@@ -22,7 +22,7 @@ toc:
         <div>
           <strong>PhD in Physics</strong>, <i>University of Cape Town</i>
         </div>
-        <div class="cvdate" style="white-space: nowrap;">2025-Present</div>
+        <div class="cvdate" style="white-space: nowrap;">2025&nbsp;-&nbsp;Present</div>
       </div>
 
 			<ul>
@@ -42,7 +42,7 @@ toc:
           <strong>MSc with Distinction in Physics</strong>, <i>University of Cape Town</i>
             (90%)
         </div>
-        <div class="cvdate" style="white-space: nowrap;">2023-2024</div>
+        <div class="cvdate" style="white-space: nowrap;">2023&nbsp;-&nbsp;2024</div>
       </div>
 
 			<ul>
@@ -71,7 +71,7 @@ toc:
 
 			<ul>
         <li> <p style="margin: 0.2em 0 0 0;">
-            Thesis: <em>Investigating the short path length corrections to jet phenomenology in heavy ion collisions</em><br>
+            Project: <em>Investigating the short path length corrections to jet phenomenology in heavy ion collisions</em><br>
         </p>
         </li>
 
@@ -90,12 +90,12 @@ toc:
           <strong>BSc in Physics and Mathematics</strong>, <i>University of Cape Town</i>
             (81%)
         </div>
-        <div class="cvdate" style="white-space: nowrap;">2019-2021</div>
+        <div class="cvdate" style="white-space: nowrap;">2019&nbsp;-&nbsp;2021</div>
       </div>
 
 			<ul>
         <li> <p style="margin: 0.2em 0 0 0;">
-            Thesis: <em>Spontaneous symmetry breaking and the Higgs mechanism.</em><br>
+            Project: <em>Spontaneous symmetry breaking and the Higgs mechanism.</em><br>
         </p>
         </li>
 
@@ -112,6 +112,15 @@ toc:
 
 ## Awards
 <table class="table table-hover">
+<tr>
+  <td>
+  <div style='float: right'>2025</div>
+  <div>
+        Best PhD Oral Presentation, Theoretical and Computational Physics, SAIP 2025
+  </div>
+  </td>
+  <!-- <td class='col-md-2' style='text-align:right;'>2025</td> -->
+</tr>
 <tr>
   <td>
   <div style='float: right'>2025&nbsp;-&nbsp;2027</div>
@@ -175,7 +184,7 @@ toc:
   <div style='float: right'>2019, 2021</div>
   <div>
         Dean’s Merit List
-    <br><p style="color:grey; font-size:0.9rem">University of Cape Town</p>
+    <br><p style="color:grey; font-size:0.9rem">University of Cape Town (not awarded in 2020 due to COVID-19)</p>
   </div>
   </td>
   <!-- <td class='col-md-2' style='text-align:right;'>2019, 2021</td> -->
@@ -249,16 +258,37 @@ Slides for my presentations are linked below under a CC-BY license.
 <table class="table table-hover">
 <tr>
   <td style='padding-right:0;'>
-  <span class='cvdate'>2025&nbsp;-&nbsp;Present</span>
       Postgraduate representative for Physics Department, University of Cape Town
   </td>
+  <td class='col-md-3' style='text-align:right; padding-left:0;'>2025&nbsp;-&nbsp;Present</td>
+</tr>
+<tr>
+  <td style='padding-right:0;'>
+      Organizer, UCT Physics Postgraduate Showcase
+  </td>
+  <td class='col-md-3' style='text-align:right; padding-left:0;'>2025, 2026</td>
 </tr>
 </table>
 
 ### Reviewing
 <table class="table table-hover">
 <tr>
+  <td style='padding-right:0;'>SCIENCE CHINA Physics, Mechanics & Astronomy</td>
+</tr>
+<tr>
+  <td style='padding-right:0;'>Annals of Physics</td>
+</tr>
+<tr>
   <td style='padding-right:0;'>Proceedings of the 68th Annual Conference of the South African Institute of Physics</td>
+</tr>
+<tr>
+  <td style='padding-right:0;'>Proceedings of the 69th Annual Conference of the South African Institute of Physics</td>
+</tr>
+<tr>
+  <td style='padding-right:0;'>Proceedings of the 70th Annual Conference of the South African Institute of Physics</td>
+</tr>
+<tr>
+  <td style='padding-right:0;'>ESKOM Science Expo 2025 Project Judge</td>
 </tr>
 </table>
 
@@ -266,12 +296,16 @@ Slides for my presentations are linked below under a CC-BY license.
 ## Teaching
 <table class="table table-hover">
 <tr>
+  <td style='padding-right:0'><strong>Third Year Particle Physics</strong> (UCT), Tutor</td>
+  <td class='col-md-2' style='text-align:right; padding-left:0;'>2026</td>
+</tr>
+<tr>
   <td style='padding-right:0'><strong>Quantum Field Theory II</strong> (<a href="https://nithecs.ac.za/south-african-theory-and-computational-school/" target="_blank">SATACS</a>), Tutor</td>
   <td class='col-md-2' style='text-align:right; padding-left:0;'>2025</td>
 </tr>
 <tr>
   <td style='padding-right:0'><strong>Quantum Field Theory I</strong> (<a href="https://nithecs.ac.za/south-african-theory-and-computational-school/" target="_blank">SATACS</a>), Tutor</td>
-  <td class='col-md-2' style='text-align:right; padding-left:0;'>2024</td>
+  <td class='col-md-2' style='text-align:right; padding-left:0;'>2024, 2025</td>
 </tr>
 <tr>
   <td style='padding-right:0'><strong>Honours Statistical Physics</strong> (UCT), Tutor</td>
@@ -283,7 +317,7 @@ Slides for my presentations are linked below under a CC-BY license.
 </tr>
 <tr>
   <td style='padding-right:0'><strong>Third Year Statistical Physics</strong> (UCT), Tutor</td>
-  <td class='col-md-2' style='text-align:right; padding-left:0;'>2023</td>
+  <td class='col-md-2' style='text-align:right; padding-left:0;'>2023, 2025</td>
 </tr>
 <tr>
   <td style='padding-right:0'><strong>First Year Physics (with laboratory)</strong> (UCT), Tutor</td>
@@ -291,7 +325,7 @@ Slides for my presentations are linked below under a CC-BY license.
 </tr>
 <tr>
   <td style='padding-right:0'><strong>High School Physics, Mathematics, Chemistry, and Computer Science</strong> (Chit-Chat Tutoring), Private Tutor</td>
-  <td class='col-md-2' style='text-align:right; padding-left:0;'>2019-2022</td>
+  <td class='col-md-2' style='text-align:right; padding-left:0;'>2019&nbsp;-&nbsp;2022</td>
 </tr>
 </table>
 
@@ -300,14 +334,26 @@ Slides for my presentations are linked below under a CC-BY license.
 <table class="table table-hover">
 <tr>
   <td style='padding-right:0;'>
-    <span class='cvdate'>2023&nbsp;-&nbsp;Present</span>
-        Ben Bert (Mentoring and helping with honours and MSc projects on phenomenological energy loss at UCT)
+        Ben Bert (Research mentor for honours and MSc projects in phenomenological energy loss at UCT)
   </td>
+  <td class='col-md-3' style='text-align:right; padding-left:0;'>2023&nbsp;-&nbsp;Present</td>
 </tr>
 <tr>
   <td style='padding-right:0;'>
-    <span class='cvdate'>2024&nbsp;-&nbsp;Present</span>
-        Tiaan van der Merwe (Mentoring and helping with honours project on phenomenological energy loss at UCT)
+        Tiaan van der Merwe (Research mentor for honours and MSc projects in phenomenological energy loss at UCT)
   </td>
+  <td class='col-md-3' style='text-align:right; padding-left:0;'>2024&nbsp;-&nbsp;Present</td>
+</tr>
+<tr>
+  <td style='padding-right:0;'>
+        Jack Brand (Research mentor for honours and MSc projects in phenomenological energy loss at UCT)
+  </td>
+  <td class='col-md-3' style='text-align:right; padding-left:0;'>2025&nbsp;-&nbsp;Present</td>
+</tr>
+<tr>
+  <td style='padding-right:0;'>
+        Daniel Broomhall (Research mentor for an honours project in phenomenological energy loss at UCT)
+  </td>
+  <td class='col-md-3' style='text-align:right; padding-left:0;'>2026</td>
 </tr>
 </table>

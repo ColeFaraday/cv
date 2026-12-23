@@ -1,0 +1,81 @@
+name: Update papers from InspireHEP
+
+on:
+  schedule:
+    - cron: "17 6 * * 1" # Mondays, 06:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: update-papers
+
+env:
+  BRANCH: auto/inspire-papers
+  BASE: ${{ github.event.repository.default_branch }}
+  GH_TOKEN: ${{ github.token }}
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - run: pip install -r scripts/requirements-fetch.txt
+
+      # Build on an open PR's branch, so edits pushed to it are kept.
+      - name: Select branch
+        run: |
+          pr=$(gh pr list --head "$BRANCH" --base "$BASE" --state open --json number --jq '.[0].number // empty')
+          echo "PR=$pr" >> "$GITHUB_ENV"
+          cp -r scripts "$RUNNER_TEMP/scripts"
+          cp publications/papers.bib "$RUNNER_TEMP/base.bib"
+          if [ -n "$pr" ]; then
+            git checkout "$BRANCH"
+          else
+            git checkout -b "$BRANCH" --no-track "origin/$BASE"
+          fi
+          cp publications/papers.bib "$RUNNER_TEMP/before.bib"
+
+      - name: Fetch from InspireHEP
+        working-directory: publications
+        env:
+          ADS_API_TOKEN: ${{ secrets.ADS_API_TOKEN }} # optional
+        run: python "$RUNNER_TEMP/scripts/fetch_inspire.py" "a Faraday, c" papers
+
+      - name: Open or update PR
+        run: |
+          summarise="$RUNNER_TEMP/scripts/summarise_bib_changes.py"
+          python "$summarise" "$RUNNER_TEMP/before.bib" publications/papers.bib > "$RUNNER_TEMP/changes.md"
+          if [ ! -s "$RUNNER_TEMP/changes.md" ]; then
+            echo "Nothing new beyond citation counts." >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add publications/papers.bib publications/papers_inspire.bib
+          git commit -m "Update papers from InspireHEP"
+
+          python "$summarise" "$RUNNER_TEMP/base.bib" publications/papers.bib > "$RUNNER_TEMP/body.md"
+          echo "After merging, pull and run \`make\` and \`make push\` to update the CV PDF and website." >> "$RUNNER_TEMP/body.md"
+
+          if [ -n "$PR" ]; then
+            git push origin "$BRANCH"
+            gh pr edit "$PR" --body-file "$RUNNER_TEMP/body.md"
+          else
+            # No open PR, so any remote branch is left over from an old one.
+            git push --force origin "$BRANCH"
+            gh pr create --base "$BASE" --head "$BRANCH" \
+              --title "Update papers from InspireHEP" --body-file "$RUNNER_TEMP/body.md"
+          fi
